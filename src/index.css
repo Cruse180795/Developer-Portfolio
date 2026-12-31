@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+    /* Fonts */
+    --font-Space-Grotesk: "Space Grotesk", sans-serif;
+    --font-Prompt: "Prompt", sans-serif;
+    --font-Montserrat-Alt: "Montserrat Alternates", sans-serif;
+
+    /* Color Theme */
+
+    --color-dracula-bg: oklch(28.8% 0.022 277.5);
+    --color-dracula-darker: oklch(25.5% 0.019 280.5);
+    --color-dracula-current: oklch(40.3% 0.032 277.8);
+    --color-dracula-fg: oklch(97.7% 0.008 106.5);
+    --color-dracula-comment: oklch(56% 0.08 270.1);
+    --color-dracula-cyan: oklch(88.3% 0.093 212.8);
+    --color-dracula-green: oklch(87.1% 0.22 148);
+    --color-dracula-orange: oklch(83.4% 0.124 66.6);
+    --color-dracula-pink: oklch(75.5% 0.183 346.8);
+    --color-dracula-purple: oklch(74.2% 0.149 301.9);
+    --color-dracula-red: oklch(68.2% 0.206 24.4);
+    --color-dracula-yellow: oklch(95.5% 0.134 112.8);
+
+    --shadow-neon-purple: 0 0 20px rgba(189, 147, 249, 0.25);
+    --shadow-neon-pink: 0 0 20px rgba(255, 121, 198, 0.25);
+    --shadow-neon-cyan: 0 0 20px rgba(139, 233, 253, 0.25);
+    --shadow-neon-green: 0 0 20px rgba(80, 250, 123, 0.2);
+    --shadow-neon-orange: 0 0 20px rgba(255, 184, 108, 0.25);
+
+    --default-transition-duration: 500ms;
+}
+
+@font-face {
+    font-family: "Space Grotesk";
+    src: url("assets/fonts/SpaceGrotesk-VariableFont_wght.woff2") format("woff2");
+    font-display: swap;
+    font-style: normal;
+    font-weight: 300 700;
+}
+
+@font-face {
+    font-family: "Prompt";
+    src: url("assets/fonts/Prompt-Regular.woff2") format("woff2");
+    font-display: swap;
+    font-style: normal;
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Montserrat Alternates";
+    src: url("assets/fonts/MontserratAlternates-SemiBoldItalic.woff2");
+    font-display: swap;
+    font-style: italic;
+    font-weight: 600;
+}
